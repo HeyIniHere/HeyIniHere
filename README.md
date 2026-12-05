@@ -1,7 +1,7 @@
 <!-- ===================== HEADER BANNER ===================== -->
 <!-- Change "Your%20Name" and the desc text. %20 = space, %E2%80%A2 = • -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F2027,50:203A43,100:2C5364&height=180&text=Your%20Name&fontSize=44&fontColor=ffffff&fontAlign=40&fontAlignY=40&desc=Electrical%20%26%20Hardware%20Engineer&descSize=18&descAlign=40&descAlignY=60" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F2027,100:2C5364&height=180&text=Your%20Name&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Electrical%20and%20Hardware%20Engineer&descSize=18&descAlignY=62" width="100%" />
 </p>
 
 <!-- ===================== TYPING TAGLINE ===================== -->
