@@ -1,6 +1,5 @@
 <!-- ===================== HEADER BANNER ===================== -->
-<!-- Change "IniAbasi Bassey" and the desc text. %20 = space, %E2%80%A2 = • -->
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB1BC&height=200&section=header&text=Your%20Name&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Electrical%20Engineer%20%E2%80%A2%20Hardware%20Builder%20%E2%80%A2%20Embedded%20Systems&descSize=18&descAlignY=58&reversal=true" /> </p> <!-- ===================== TYPING TAGLINE ===================== --> <p align="center">
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB1BC&height=200&section=header&text=IniAbasi%20Bassey&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Electrical%20Engineer%20%E2%80%A2%20Software%20Enthusiast%20%E2%80%A2%20Hardware%20Builder&descSize=18&descAlignY=58&reversal=true" /> </p> <!-- ===================== TYPING TAGLINE ===================== --> <p align="center">
 
 <!-- ===================== TYPING TAGLINE ===================== -->
 <p align="center">
@@ -9,18 +8,18 @@
 
 <!-- ===================== CONTACT BADGES ===================== -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-Your%20Name-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/iniabasi-bassey/">
+    <img src="https://img.shields.io/badge/LinkedIn-IniAbasi%20Bassey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:you@example.com">
+  <a href="mailto:iniabasi.o.bassey.th@dartmouth.edu">
     <img src="https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
+  <a href="https://github.com/HeyIniHere?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-All%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
-<p align="center">🎯 Interested in Summer 2027 Hardware, Electrical & Embedded Engineering opportunities</p>
+<p align="center">🎯 Interested in Summer 2027  Electrical, Hardware, & Embedded Engineering opportunities</p>
 
 ---
 
@@ -29,8 +28,9 @@
 ```python
 me = {
     "name": "Your Name",
-    "education": "B.E. / B.S. in Engineering @ Your School",
-    "focus": ["Analog & Digital Circuits", "Control Systems", "FPGA / Digital Design"],
+    "education": "B.E./M.Eng in Electrical Engineering @ Dartmouth College",
+"B.A in Computer Science at Colby College"
+    "focus": ["Analog & Digital Circuits", "FPGA / Digital Design", "Control Systems", ],
     "tools": ["Verilog/VHDL", "MATLAB/Simulink", "LTspice", "Vivado", "Oscilloscopes & Bench Equipment"],
     "currently": "Building, documenting, and learning",
 }
