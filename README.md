@@ -27,11 +27,11 @@
 
 ```python
 me = {
-    "name": "Your Name",
+    "name": "IniAbasi Bassey",
     "education": "B.E./M.Eng in Electrical Engineering @ Dartmouth College",
 "B.A in Computer Science at Colby College"
-    "focus": ["Analog & Digital Circuits", "FPGA / Digital Design", "Control Systems", ],
-    "tools": ["Verilog/VHDL", "MATLAB/Simulink", "LTspice", "Vivado", "Oscilloscopes & Bench Equipment"],
+    "focus": ["Analog & Digital Circuits", "FPGA / Digital Design", "Control Systems"],
+    "tools": ["Verilog/VHDL", "KiCAD", "LTspice", "MATLAB/Simulink","Vivado", "Oscilloscopes & Bench Equipment"],
     "currently": "Building, documenting, and learning",
 }
 ```
@@ -112,7 +112,7 @@ I'm an engineering student who enjoys taking a design from paper to a working ci
         <img src="https://img.shields.io/badge/FSM%20Design-555?style=flat-square" />
       </p>
       <p align="center">
-        <a href="https://github.com/YOUR_USERNAME/FPGA-REPO">
+        <a href="https://github.com/HeyIniHere/FPGA-VGA-Mario-Game">
           <img src="https://img.shields.io/badge/View%20Project-7F5AF0?style=for-the-badge&logo=github&logoColor=white" />
         </a>
       </p>
@@ -128,8 +128,8 @@ I'm an engineering student who enjoys taking a design from paper to a working ci
 
 | Project | Description | Tech | Link |
 |---|---|---|---|
-| **[Project name]** | [One-line description] | [Python, C, etc.] | [Repo](https://github.com/YOUR_USERNAME/REPO) |
-| **[Project name]** | [One-line description] | [Tech] | [Repo](https://github.com/YOUR_USERNAME/REPO) |
+| **Blueprint.edu** | [One-line description] | [Python, JavaScript, Flask, Java, HTML, CSS, OpenAI API] | [Repo](https://github.com/benj652/CS422-StartUp) |
+| **NextWatch** | [One-line description] | [Tech] | [Repo](https://github.com/YOUR_USERNAME/REPO) |
 
 ---
 
